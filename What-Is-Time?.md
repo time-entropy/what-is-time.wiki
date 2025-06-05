@@ -1,4 +1,4 @@
-###** What Is Time?**
+### What Is Time?
 
 Time as a Cosmic Mosaic: How Space, Entropy, and Moments Interlock
 
