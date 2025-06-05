@@ -19,7 +19,7 @@ Higher entropy = a more "advanced" moment in time’s arrow. Think of it like cl
 Example:
 If two transformations could happen next, the one with higher entropy "wins"—locking in the next moment.
 
-**3. Non-Uniform Time: Why Some Moments Are Missing**
+**3. Non-Uniform Time: **
 Not all entropy values are reached equally:
 
 Parallel transformations might share the same entropy, but only one can occur (like choosing a path in a maze).
@@ -27,7 +27,7 @@ Gaps in entropy mean some potential moments never exist. Time isn’t continuous
 Cosmic Glitch? This explains why time feels smooth—our perception averages trillions of Planck-scale jumps.
 
 **4. Relativity Meets Entropy: Time Dilation’s Secret**
-Einstein’s time dilation gets a quantum twist:
+Einstein’s gravitational time dilation gets a quantum twist:
 
 Gravity stretches space, slowing SEQ transformation rates—like a stretched spring vibrating slower.
 Fewer flips per second = slower local time. Entropy still climbs, but at a reduced pace near massive objects.
@@ -37,8 +37,8 @@ Testable Prediction: This model hints at asymmetry in electron/positron behavior
 The cosmos might be a colossal entropy-driven computer:
 
 Input: Space transformations.
-Output: Time’s arrow, woven from entropy values.
+Output: Time’s arrow, calculate entropy values from space transformation matrices.
 Code: A multiplicative entropy formula tying quantum mechanics to thermodynamics.
-Final Thought: If space is a network and entropy its clock, then we’re the universe observing its own ticks.
+Final Thought: space is a network and entropy its clock.
 
 For the full theory, see the original paper: Time-Entropy Mirroring via Space Transformation and Mass-Gravity Duality via QCD-Higgs Synergy. Preprints. https://doi.org/10.20944/preprints202505.0270.v1
