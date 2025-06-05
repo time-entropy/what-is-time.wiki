@@ -19,7 +19,7 @@ Higher entropy = a more "advanced" moment in time’s arrow. Think of it like cl
 Example:
 If two transformations could happen next, the one with higher entropy "wins"—locking in the next moment.
 
-**3. Non-Uniform Time: **
+**3. Non-Uniform Time:**
 Not all entropy values are reached equally:
 
 Parallel transformations might share the same entropy, but only one can occur (like choosing a path in a maze).
