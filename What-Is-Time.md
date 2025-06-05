@@ -41,4 +41,3 @@ Output: Time’s arrow, calculate entropy values from space transformation matri
 Code: A multiplicative entropy formula tying quantum mechanics to thermodynamics.
 Final Thought: space is a network and entropy its clock.
 
-For the full theory, see the original paper: Time-Entropy Mirroring via Space Transformation and Mass-Gravity Duality via QCD-Higgs Synergy. Preprints. https://doi.org/10.20944/preprints202505.0270.v1
